@@ -33,7 +33,7 @@ versions can't connect to each other.
 
 ## Playing
 
-- **Host Game**: pick a building, a mode and how many bots, then **Start Match**. Your LAN address is shown, so
+- **Host Game**: pick a building, a mode, a map style and how many bots, then **Start Match**. Your LAN address is shown, so
   friends know what to type.
 - **Join Game**: type the host's address.
 - **Character**: pick a skin. It is painted in your team's colour.
@@ -73,6 +73,18 @@ Warzone: a tap marks it in yellow, a quick double tap marks danger in red, and a
 red marker on them; pings show on screen and on the map. Drop the gun in your hands (**Z**) to give it to a
 teammate.
 
+The host also picks a **map style**, in any mode and with any building. The map itself stays the same:
+
+| Style | What it is like |
+|---|---|
+| **Battlefield** | The daytime battlefield. |
+| **Night** | Moonlight and lit rooms. Everyone has a flashlight (**L**), vehicles have headlights, and bots see less far, unless your light is on. |
+| **Alien world** | A violet sky, crystal spires and giant glowing mushrooms, with low gravity: you jump about 2 m high. |
+| **Winter** | Snow on the ground, the roofs and the trees, and more falling. |
+| **Desert sunset** | A low orange sun over sand. |
+| **Storm** | Rain, lightning and thunder. Nobody sees as far. |
+| **Toxic wasteland** | Dead trees and glowing pools in a green haze. |
+
 The host can add up to 15 **bots** (Beginner, Intermediate or Expert) in every mode.
 
 Every mode has **loot**: chests in the rooms and around the arena (the host sets how many), and rarer gold chests.
@@ -93,7 +105,8 @@ building from Revit (see below).
 | Sprint | Left Shift (hold) | LT |
 | Crouch | Left Ctrl (hold) | B |
 | Reload | R | X |
-| Switch weapon | 1 / 2 / 3, Q, mouse wheel | D-pad down |
+| Switch weapon | 1 / 2 / 3, Q, mouse wheel | D-pad down (tap) |
+| Flashlight (Night) | L | D-pad down (hold) |
 | Open a chest, take a gun, open / close a door, deposit cash | E | Y |
 | Drop the gun in your hands (for a teammate) | Z | Right stick (hold) |
 | Get in / out of a vehicle | E | Y |
